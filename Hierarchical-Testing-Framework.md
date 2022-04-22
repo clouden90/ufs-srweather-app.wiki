@@ -1,4 +1,10 @@
-# Summary of the available testing capabilities within the UFS components:
+# Hierarchical Testing Framework -Diagram
+
+<img width="832" alt="Screen Shot 2022-04-22 at 9 40 17 AM" src="https://user-images.githubusercontent.com/30629225/164726402-8677c5a1-5ec8-4e63-82de-adb44a4fed27.png">
+
+Consider a hierarchical testing framework such as the one described in the Figure above. Note that DA is data assimilation and LR/MR/HR refers to low-, medium- and high-resolution.
+
+# Summary of the available testing capabilities within the UFS components
 
 | Apps          | build test (within ufs-weather model)          | unit test | integration test        | check encoding                              |
 | ------------- |:-------------:       | :----------: |   :----------:              | :----------:                                |
@@ -43,3 +49,5 @@ fv3atm contains several subcomponents:
  - The cpl coupler code connects the different components and allows them to communicate.
 
 Currently, there is no "unit test" for fv3atm, but it is possible to test it by using the ATM standalone regression tests (`-DAPP=ATM `). There are ~84 ATM standalone cases within the current ufs-weather model with different configurations (e.g. grid resolutions, physical suites, regional/global domain ...etc).
+
+## stochastic_physics
