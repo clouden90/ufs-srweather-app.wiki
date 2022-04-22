@@ -22,7 +22,7 @@ Currently, CCPP single-column model ([CCPP-SCM](https://github.com/NCAR/ccpp-scm
 * Atlantic Stratocumulus Transition EXperiment (ASTEX) (maritime stratocumulus- to-cumulus transition)
 * Barbados Oceanographic and Meteorological EXperiment (BOMEX) (maritime shal- low convection)
 * Large eddy simulation ARM Symbiotic Simulation and Observation (LASSO) for May 18, 2016 (continental shallow convection)
-* UFS initial conditions for 38.1 N, 98.5 W (central Kansas) for 00Z on Oct. 3, 2016 with Noah variables on the C96 FV3 grid (Ties to the UFS)
+* UFS initial conditions for 38.1 N, 98.5 W (central Kansas) for 00Z on Oct. 3, 2016 with Noah variables on the C96 FV3 grid (single column ufs replay)
 
 ## UPP
 The Unified Post Processor ([UPP](https://github.com/NOAA-EMC/UPP/tree/develop)) software package is a software package designed to generate useful products from raw model output. Output from the UPP is in National Weather Service (NWS) and World Meteorological Organization (WMO) GRIB2 format and can be used directly by visualization, plotting, or verification packages, or for further downstream post-processing, e.g. statistical post-processing techniques.
