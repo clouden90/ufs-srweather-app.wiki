@@ -26,4 +26,20 @@ Currently, CCPP single-column model ([CCPP-SCM](https://github.com/NCAR/ccpp-scm
 
 ## UPP
 The Unified Post Processor ([UPP](https://github.com/NOAA-EMC/UPP/tree/develop)) software package is a software package designed to generate useful products from raw model output. Output from the UPP is in National Weather Service (NWS) and World Meteorological Organization (WMO) GRIB2 format and can be used directly by visualization, plotting, or verification packages, or for further downstream post-processing, e.g. statistical post-processing techniques.
+
 Currently, UPP repo only contains a simple build test by using github action workflow, but it is possible to test the UPP by using the regression test cases within the ufs-weather-model.
+
+## fv3atm
+This repository contains a driver and key subcomponents of the atmospheric component of the NOAA's [Unified Forecast System (UFS)](https://ufscommunity.org/) weather model.
+
+fv3atm contains several subcomponents:
+ - The Finite-Volume Cubed-Sphere (FV3) dynamical core, originally from the [Geophysical Fluid Dynamics Laboratory (https://www.gfdl.noaa.gov/).
+ - The Common Community Physics Package (CCPP) supported by the[Developmental Testbed Center (DTC)](https://dtcenter.org/community-code/common-community-physics-package-ccpp),including:
+   - [CCPP Framework](https://github.com/NCAR/ccpp-framework).
+   - [CCPP Physics](https://github.com/NCAR/ccpp-physics)
+ - wrapper code to call [UFS stochastic physics](https://stochastic-physics.readthedocs.io/en/latest/)
+ - The io code handles netCDF I/O.
+ - The Unified Post Processor ([UPP](https://github.com/NOAA-EMC/UPP/tree/develop)) handles inline post processing (e.g. nc to GRIB2).
+ - The cpl coupler code connects the different components and allows them to communicate.
+
+Currently, there is no "unit test" for fv3atm, but it is possible to test it by using the ATM standalone regression tests (`-DAPP=ATM `). There are ~84 ATM standalone cases within the current ufs-weather model with different configurations (e.g. grid resolutions, physical suites, regional/global domain ...etc).
