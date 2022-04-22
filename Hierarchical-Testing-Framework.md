@@ -10,3 +10,20 @@
 | WW3         |  -DAPP=ATMW |    | Regression test  |                          code coverage                  |
 | GOCART |  -DAPP=ATMAERO |    | Regression test  |                         |
 | stochastic_physics         |  -DAPP=ATM |  stoch_unit_tests  | Regression test  |                         |
+
+## CCPP
+The Common Community Physics Package (CCPP) is designed to facilitate the implementation of physics innovations in state-of-the-art atmospheric models, the use of various models to develop physics, and the acceleration of transition of physics innovations to operational NOAA models. 
+
+There are two distinct parts to the CCPP: a library of physical parameterizations ([CCPP-Physics](https://github.com/NCAR/ccpp-physics)) that conforms to selected standards, and an infrastructure ([CCPP-Framework](https://github.com/NCAR/ccpp-framework)) that enables connecting the physics to a host model. 
+
+Currently, CCPP single-column model ([CCPP-SCM](https://github.com/NCAR/ccpp-scm)) can serve as the simplest example/unit test for using the CCPP and its framework in an atmospheric model. Several cases are included in the develop repository to serve as examples for users to create their own and for basic research:
+* Tropical Warm Pool – International Cloud Experiment (TWP-ICE) (maritime deep convection)
+* Atmospheric Radiation Measurement (ARM) Southern Great Plains (SGP) Sum- mer 1997 (continental deep convection)
+* Atlantic Stratocumulus Transition EXperiment (ASTEX) (maritime stratocumulus- to-cumulus transition)
+* Barbados Oceanographic and Meteorological EXperiment (BOMEX) (maritime shal- low convection)
+* Large eddy simulation ARM Symbiotic Simulation and Observation (LASSO) for May 18, 2016 (continental shallow convection)
+* UFS initial conditions for 38.1 N, 98.5 W (central Kansas) for 00Z on Oct. 3, 2016 with Noah variables on the C96 FV3 grid (Ties to the UFS)
+
+## UPP
+The Unified Post Processor ([UPP](https://github.com/NOAA-EMC/UPP/tree/develop)) software package is a software package designed to generate useful products from raw model output. Output from the UPP is in National Weather Service (NWS) and World Meteorological Organization (WMO) GRIB2 format and can be used directly by visualization, plotting, or verification packages, or for further downstream post-processing, e.g. statistical post-processing techniques.
+Currently, UPP repo only contains a simple build test by using github action workflow, but it is possible to test the UPP by using the regression test cases within the ufs-weather-model.
