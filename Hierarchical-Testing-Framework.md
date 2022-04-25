@@ -12,7 +12,7 @@ Table:
 | ------------- |:-------------:       | :----------: |   :----------:              | :----------:                                |
 | CCPP          |                   |   CCPP-SCM |            |   physics & framework       | 
 | UPP           |                   |                 | Regression test          |                                           |
-| FMS           |                   |                 | AM4 Regression test          |   line checks                                        |
+| FMS           |                   |                 | AM4 Regression test          |   Checks code for line lengths, tabs, and trailing whitespace                                        |
 | fv3atm        |  -DAPP=ATM      |    | Regression test   |                                           |
 | mom6          |  -DAPP=NG-GODAS | mom6-examples   | Regression test   |            code coverage                               |
 | cice6         |  -DAPP=NG-GODAS | gx3 test case   | Regression test  |                          code coverage                  |
@@ -43,6 +43,11 @@ Currently, CCPP single-column model ([CCPP-SCM](https://github.com/NCAR/ccpp-scm
 The Unified Post Processor ([UPP](https://github.com/NOAA-EMC/UPP/tree/develop)) software package is a software package designed to generate useful products from raw model output. Output from the UPP is in National Weather Service (NWS) and World Meteorological Organization (WMO) GRIB2 format and can be used directly by visualization, plotting, or verification packages, or for further downstream post-processing, e.g. statistical post-processing techniques.
 
 Currently, UPP repo only contains a simple build test by using github action workflow, but it is possible to test the UPP by using the regression test cases within the ufs-weather-model.
+
+## FMS
+The Flexible Modeling System ([FMS](https://github.com/NOAA-GFDL/FMS)) is a software framework for supporting the efficient development, construction, execution, and scientific interpretation of atmospheric, oceanic, and climate system models.The FMS repository[hpc-stack](https://github.com/NOAA-EMC/hpc-stack) contains a CI workflow to check/build/run regression tests for the FMS repository.
+
+The FMS submodule has been moved out of the ufs-weather-model repository, it is built as a library under hpc-stack and used as a prebuilt library in ufs-weather-model build system.
 
 ## fv3atm
 This repository contains a driver and key subcomponents of the atmospheric component of the NOAA's [Unified Forecast System (UFS)](https://ufscommunity.org/) weather model.
