@@ -71,4 +71,10 @@ fv3atm contains several subcomponents:
 Currently, there is no "unit test" for fv3atm, but it is possible to test it by using the ATM standalone [regression tests](https://docs.google.com/spreadsheets/d/15m9v5_veGaF-UwP7DEEB-lucQrNjidWudYcmaEcF7_E/edit?usp=sharing) (`-DAPP=ATM`). There are ~84 ATM standalone cases within the current ufs-weather model with different configurations (e.g. grid resolutions, physical suites, regional/global domain ...etc).
 
 ## stochastic_physics
-[stochastic_physics](https://github.com/noaa-psd/stochastic_physics.git) contains the stochastic physics pattern generator for the Unified Forecast System. Currently it has standalone unit test case under `stochastic_physics/unit_tests`.
+[stochastic_physics](https://github.com/noaa-psd/stochastic_physics.git) contains the stochastic physics pattern generator for the Unified Forecast System. Currently it have standalone unit test cases under `stochastic_physics/unit_tests.
+
+## mom6
+[mom6](https://github.com/NOAA-EMC/MOM6) is the ocean component of the UFS weather model. Several model test configurations (TCs) are supported, and are based on configurations in the [MOM6-examples](https://github.com/NOAA-GFDL/MOM6-examples/wiki) repository (e.g. [Unit testing of various model components](https://github.com/NOAA-GFDL/MOM6-examples/tree/dev/gfdl/ocean_only/unit_tests), A low-resolution version of the benchmark configuration, ...etc) More details can be found [here](https://github.com/NOAA-EMC/MOM6/tree/dev/emc/.testing). It is also possible to test mom6 using the NG-GODAS apps within the ufs-weather model (`-DAPP=NG-GODAS`).
+
+## cice6
+[cice6](https://github.com/NOAA-EMC/CICE/tree/emc/develop) is the sea-ice component of the UFS weather model. The cice6 (and [icepack](https://github.com/CICE-Consortium/Icepack)) has CI workflow to automatically build/check/test (travis_suite)  the model. It is also possible to test cice6 using the NG-GODAS apps within the ufs-weather model (`-DAPP=NG-GODAS`).
