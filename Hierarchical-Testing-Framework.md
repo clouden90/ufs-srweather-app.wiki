@@ -11,13 +11,14 @@ Table:
 | Apps          | build test (within ufs-weather model)          | unit test | integration test        | check encoding                              |
 | ------------- |:-------------:       | :----------: |   :----------:              | :----------:                                |
 | CCPP          |                   |   CCPP-SCM |            |   physics & framework       | 
+| UFS_UTILS     |                   |       ctest (27)          |           |                                           |
 | UPP           |                   |                 | Regression test          |                                           |
 | FMS           |                   |                 | AM4 Regression test          |   Checks code for line lengths, tabs, and trailing whitespace                                        |
-| fv3atm        |  -DAPP=ATM      |    | Regression test   |                                           |
-| mom6          |  -DAPP=NG-GODAS | mom6-examples   | Regression test   |            code coverage                               |
-| cice6         |  -DAPP=NG-GODAS | gx3 test case   | Regression test  |                          code coverage                  |
-| WW3         |  -DAPP=ATMW |    | Regression test  |                          code coverage                  |
-| GOCART |  -DAPP=ATMAERO |    | Regression test  |                         |
+| fv3atm        |  -DAPP=ATM      |    | Regression test (84)   |                                           |
+| mom6          |  -DAPP=NG-GODAS | mom6-examples   | Regression test (13)   |            code coverage                               |
+| cice6         |  -DAPP=NG-GODAS | gx3 test case   | Regression test (13)  |                          code coverage                  |
+| WW3         |  -DAPP=ATMW |    | Regression test (2)  |                          code coverage                  |
+| GOCART |  -DAPP=ATMAERO |    | Regression test (1)  |                         |
 | stochastic_physics         |  -DAPP=ATM |  stoch_unit_tests  | Regression test  |                         |
 
 Excel sheet for UFS apps and components: [here](https://docs.google.com/spreadsheets/d/1oVGR35qiJvkjRcYSNxPMnK_8M0XtnY57/edit?usp=sharing&ouid=101609326917832572254&rtpof=true&sd=true)
@@ -38,6 +39,11 @@ Currently, CCPP single-column model ([CCPP-SCM](https://github.com/NCAR/ccpp-scm
 * Barbados Oceanographic and Meteorological EXperiment (BOMEX) (maritime shal- low convection)
 * Large eddy simulation ARM Symbiotic Simulation and Observation (LASSO) for May 18, 2016 (continental shallow convection)
 * UFS initial conditions for 38.1 N, 98.5 W (central Kansas) for 00Z on Oct. 3, 2016 with Noah variables on the C96 FV3 grid (single column ufs replay)
+
+## UFS_UTILS
+This [UFS_UTILS](https://github.com/ufs-community/UFS_UTILS) contains the utilities (under the sorc directory) that can be used to generate IC/BC/orography/surface climatology files for the UFS model.
+
+Currently, the UFS_UTILS repo contains 27 ctests (unit tests) to cover most of the utilities.
 
 ## UPP
 The Unified Post Processor ([UPP](https://github.com/NOAA-EMC/UPP/tree/develop)) software package is a software package designed to generate useful products from raw model output. Output from the UPP is in National Weather Service (NWS) and World Meteorological Organization (WMO) GRIB2 format and can be used directly by visualization, plotting, or verification packages, or for further downstream post-processing, e.g. statistical post-processing techniques.
