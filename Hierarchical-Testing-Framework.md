@@ -17,7 +17,7 @@ Table:
 | fv3atm        |  -DAPP=ATM      |    | Regression test (84)   |                                           |
 | mom6          |  -DAPP=NG-GODAS | mom6-examples   | Regression test (13)   |            code coverage                               |
 | cice6         |  -DAPP=NG-GODAS | gx3 test case   | Regression test (13)  |                          code coverage                  |
-| WW3         |  -DAPP=ATMW |    | Regression test (2)  |                          code coverage                  |
+| WW3         |  -DAPP=ATMW |    | Regression test (2)  |                                            |
 | GOCART |  -DAPP=ATMAERO |    | Regression test (1)  |                         |
 | stochastic_physics         |  -DAPP=ATM |  stoch_unit_tests  | Regression test  |                         |
 
@@ -78,3 +78,15 @@ Currently, there is no "unit test" for fv3atm, but it is possible to test it by 
 
 ## cice6
 [cice6](https://github.com/NOAA-EMC/CICE/tree/emc/develop) is the sea-ice component of the UFS weather model. The cice6 (and [icepack](https://github.com/CICE-Consortium/Icepack)) has CI workflow to automatically build/check/test (travis_suite)  the model. It is also possible to test cice6 using the NG-GODAS apps within the ufs-weather model (`-DAPP=NG-GODAS`).
+
+## ww3
+[ww3](https://github.com/NOAA-EMC/WW3/tree/d00e431a28a4225fdd8f8303e1c12b5a01e0d85e) WAVEWATCH III is a community wave modeling framework that includes the latest scientific advancements in the field of wind-wave modeling and dynamics. It has standalone regtests (under `regtests/bin/run_cmake_test`). I is also possible to test ww3 using the ATMW mode within the ufs-weather model (`-DAPP=ATMW`).
+
+## GOCART
+[GOCART](https://github.com/GEOS-ESM/GOCART/tree/main) is aa aerosol model including process library and framework interfaces (MAPL, NUOPC, and CCPP). Currently there is no standalone test case for GOCART, but it is possible to test GOCART using the ATM-GOCART mode within the ufs-weather model (`-DAPP=ATMAERO`).
+
+## CMEPS
+[CMEPS](https://github.com/NOAA-EMC/CMEPS) is NUOPC based Community Mediator for Earth Prediction Systems. Currently there is no standalone test case for CMEPS, but it is possible to test it using ufs coupled model regression tests.
+
+## CDEPS
+[CDEPS](https://github.com/NOAA-EMC/CDEPS/tree/develop) is a Community Data Models for Earth Prediction Systems. Currently there is no standalone test case for CDEPS, but it is possible to test it using ufs datm model regression tests (e.g. `-DAPP=NG-GODAS`).
