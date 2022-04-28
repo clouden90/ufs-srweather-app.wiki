@@ -27,6 +27,9 @@ The regression tests used to maintain software integrity as innovations are adde
 
 The operational requirement test (opnReqTest) addresses an aspect of the requirements new implementations should satisfy for operational usage, and uses the same testing framework used by the regression test. More details can be found [here](https://ufs-weather-model.readthedocs.io/en/latest/BuildingAndRunning.html#using-the-operational-requirement-test-script). 
 
+Additionally, [the catalog of case studies for UFS Weather model](https://ufs-case-studies.readthedocs.io/en/develop/Intro.html) aims at facilitating the development and improvement of NOAA operational modeling systems by making available datasets and codes that allow researchers to configure and run the Unified Forecast System (UFS) for a number of cases that represent known biases of the NOAA operational Global Forecast System (GFS). Currently there are ~10 test cases that offer both global and regional domain configurations of the case studies to provide flexibility to users.
+
+
 ## CCPP
 The Common Community Physics Package (CCPP) is designed to facilitate the implementation of physics innovations in state-of-the-art atmospheric models, the use of various models to develop physics, and the acceleration of transition of physics innovations to operational NOAA models. 
 
