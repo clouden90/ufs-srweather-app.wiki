@@ -14,7 +14,7 @@ Table:
 | UFS_UTILS     |                   |       ctest (27)          |           |                                           |
 | UPP           |                   |                 | Regression test          |                                           |
 | FMS           |                   |                 | AM4 Regression test          |   Checks code for line lengths, tabs, and trailing whitespace                                        |
-| fv3atm        |  -DAPP=ATM      |    | Regression test (84)   |                                           |
+| fv3atm        |  -DAPP=ATM      |    | Regression test (85)   |                                           |
 | mom6          |  -DAPP=NG-GODAS | mom6-examples   | Regression test (13)   |            code coverage                               |
 | cice6         |  -DAPP=NG-GODAS | gx3 test case   | Regression test (13)  |                          code coverage                  |
 | WW3         |  -DAPP=ATMW |    | Regression test (2)  |                                            |
@@ -23,7 +23,7 @@ Table:
 
 Excel sheet for UFS apps and components: [here](https://docs.google.com/spreadsheets/d/1oVGR35qiJvkjRcYSNxPMnK_8M0XtnY57/edit?usp=sharing&ouid=101609326917832572254&rtpof=true&sd=true)
 
-The regression tests used to maintain software integrity as innovations are added. Currently there are totally 127 regression tests in ufs-weather-model repo, and [here](https://docs.google.com/spreadsheets/d/15m9v5_veGaF-UwP7DEEB-lucQrNjidWudYcmaEcF7_E/edit?usp=sharing) is the excel sheet to summarize all the 127 RT cases.
+The regression tests used to maintain software integrity as innovations are added. Currently there are totally 129 regression tests in ufs-weather-model repo, and [here](https://docs.google.com/spreadsheets/d/15m9v5_veGaF-UwP7DEEB-lucQrNjidWudYcmaEcF7_E/edit?usp=sharing) is the excel sheet to summarize all the 129 RT cases.
 
 The operational requirement test (opnReqTest) addresses an aspect of the requirements new implementations should satisfy for operational usage, and uses the same testing framework used by the regression test. More details can be found [here](https://ufs-weather-model.readthedocs.io/en/latest/BuildingAndRunning.html#using-the-operational-requirement-test-script). 
 
@@ -71,7 +71,7 @@ fv3atm contains several subcomponents:
  - The Unified Post Processor ([UPP](https://github.com/NOAA-EMC/UPP/tree/develop)) handles inline post processing (e.g. nc to GRIB2).
  - The cpl coupler code connects the different components and allows them to communicate.
 
-Currently, there is no "unit test" for fv3atm, but it is possible to test it by using the ATM standalone [regression tests](https://docs.google.com/spreadsheets/d/15m9v5_veGaF-UwP7DEEB-lucQrNjidWudYcmaEcF7_E/edit?usp=sharing) (`-DAPP=ATM`). There are ~84 ATM standalone cases within the current ufs-weather model with different configurations (e.g. grid resolutions, physical suites, regional/global domain ...etc).
+Currently, there is no "unit test" for fv3atm, but it is possible to test it by using the ATM standalone [regression tests](https://docs.google.com/spreadsheets/d/15m9v5_veGaF-UwP7DEEB-lucQrNjidWudYcmaEcF7_E/edit?usp=sharing) (`-DAPP=ATM`). There are ~85 ATM standalone cases within the current ufs-weather model with different configurations (e.g. grid resolutions, physical suites, regional/global domain ...etc).
 
 ## stochastic_physics
 [stochastic_physics](https://github.com/noaa-psd/stochastic_physics.git) contains the stochastic physics pattern generator for the Unified Forecast System. Currently it have standalone unit test cases under `stochastic_physics/unit_tests.
