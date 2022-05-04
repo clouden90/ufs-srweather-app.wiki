@@ -20,6 +20,7 @@ Table:
 | WW3         |  -DAPP=ATMW |    | Regression test (2)  |                                            |
 | GOCART |  -DAPP=ATMAERO |    | Regression test (1)  |                         |
 | stochastic_physics         |  -DAPP=ATM |  stoch_unit_tests  | Regression test  |                         |
+| HYCOM         |  -DAPP=HAFS-ALL |  hycom-examples  | Regression test  |                         |
 
 Excel sheet for UFS apps and components: [here](https://docs.google.com/spreadsheets/d/1oVGR35qiJvkjRcYSNxPMnK_8M0XtnY57/edit?usp=sharing&ouid=101609326917832572254&rtpof=true&sd=true)
 
@@ -95,3 +96,6 @@ Currently, there is no "unit test" for fv3atm, but it is possible to test it by 
 
 ## CDEPS
 [CDEPS](https://github.com/NOAA-EMC/CDEPS/tree/develop) is a Community Data Models for Earth Prediction Systems. Currently there is no standalone test case for CDEPS, but it is possible to test it using ufs datm model regression tests (e.g. `-DAPP=NG-GODAS`).
+
+## HYCOM
+[HYCOM](https://github.com/HYCOM) is the ocean component for the Hurricane Analysis Forecast System (HAFS). Several model test configurations are supported, and configurations can be found in the [HYCOM-examples](https://github.com/HYCOM/HYCOM-examples) repository. It is also possible to test hycom using the HAFS apps with the datm model (`-DAPP=HAFS-ALL`, case: hafs_regional_datm_cdeps).
