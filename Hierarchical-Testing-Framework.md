@@ -28,7 +28,9 @@ Excel sheet for 129 RT cases: [here](https://docs.google.com/spreadsheets/d/15m9
 
 The regression tests used to maintain software integrity as innovations are added. Currently there are totally 129 regression tests in ufs-weather-model repo, and [here](https://docs.google.com/spreadsheets/d/15m9v5_veGaF-UwP7DEEB-lucQrNjidWudYcmaEcF7_E/edit?usp=sharing) is the excel sheet to summarize all the 129 RT cases.
 
-The operational requirement test (opnReqTest) addresses an aspect of the requirements new implementations should satisfy for operational usage, and uses the same testing framework used by the regression test. More details can be found [here](https://ufs-weather-model.readthedocs.io/en/latest/BuildingAndRunning.html#using-the-operational-requirement-test-script). 
+The operational requirement test (opnReqTest) addresses an aspect of the requirements new implementations should satisfy for operational usage, and uses the same testing framework used by the regression test. Currently the opnReqTest supports the following test cases: `thr`, `mpi`, `dcp`, `rst`, `bit`, and `dbg`. More details can be found [here](https://ufs-weather-model.readthedocs.io/en/latest/BuildingAndRunning.html#using-the-operational-requirement-test-script).
+
+Currently the ufs-weather model repo (under tests/auto) contains a auto-RT script which allow one to run RT cases automatically on NOAA tier-1 machines. Also there is a CI automation script allows the code managers to check pull requests. 
 
 Additionally, [the catalog of case studies for UFS Weather model](https://ufs-case-studies.readthedocs.io/en/develop/Intro.html) aims at facilitating the development and improvement of NOAA operational modeling systems by making available datasets and codes that allow researchers to configure and run the Unified Forecast System (UFS) for a number of cases that represent known biases of the NOAA operational Global Forecast System (GFS). Currently there are ~10 test cases that offer both global and regional domain configurations of the case studies to provide flexibility to users.
 
