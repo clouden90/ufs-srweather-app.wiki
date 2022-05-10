@@ -85,7 +85,9 @@ Currently, there is no "unit test" for fv3atm, but it is possible to test it by 
 [mom6](https://github.com/NOAA-EMC/MOM6) is the ocean component of the UFS weather model. Several model test configurations (TCs) are supported, and are based on configurations in the [MOM6-examples](https://github.com/NOAA-GFDL/MOM6-examples/wiki) repository (e.g. [Unit testing of various model components](https://github.com/NOAA-GFDL/MOM6-examples/tree/dev/gfdl/ocean_only/unit_tests), A low-resolution version of the benchmark configuration, ...etc) More details can be found [here](https://github.com/NOAA-EMC/MOM6/tree/dev/emc/.testing). It is also possible to test mom6 using the NG-GODAS apps within the ufs-weather model (`-DAPP=NG-GODAS`).
 
 ## cice6
-[cice6](https://github.com/NOAA-EMC/CICE/tree/emc/develop) is the sea-ice component of the UFS weather model. The cice6 (and [icepack](https://github.com/CICE-Consortium/Icepack)) has CI workflow to automatically build/check/test (travis_suite)  the model. It is also possible to test cice6 using the NG-GODAS apps within the ufs-weather model (`-DAPP=NG-GODAS`).
+[cice6](https://github.com/NOAA-EMC/CICE/tree/emc/develop) is the sea-ice component of the UFS weather model. The cice6 (and [icepack](https://github.com/CICE-Consortium/Icepack)) has CI workflow to do automatic build/check/test (travis_suite) for the model. It is also possible to test cice6 using the NG-GODAS apps within the ufs-weather model (`-DAPP=NG-GODAS`).
+
+cice6 contains [IcePack](https://github.com/CICE-Consortium/Icepack) (the column physics of the sea ice model CICE). It also has CI workflow to do automatic build/check/test (travis_suite) for the sea-ice thermodynamics (no motion) part.
 
 ## ww3
 [ww3](https://github.com/NOAA-EMC/WW3/tree/d00e431a28a4225fdd8f8303e1c12b5a01e0d85e) WAVEWATCH III is a community wave modeling framework that includes the latest scientific advancements in the field of wind-wave modeling and dynamics. It has standalone regtests (under `regtests/bin/run_cmake_test`). I is also possible to test ww3 using the ATMW mode within the ufs-weather model (`-DAPP=ATMW`).
