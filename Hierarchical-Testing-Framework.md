@@ -1,5 +1,5 @@
-# Hierarchical Testing Framework
-The goals of the hierarchical testing framework are to proved:
+# UFS Hierarchical Testing Framework
+The goals of the UFS hierarchical testing framework are to proved:
 
 * A common infrastructure for testing physics developments that works across all temporal and spatial scales and facilitates as efficient R2O pipeline;
 * Simple-to-complex, lower-res-to-higher-res testing;
@@ -7,21 +7,29 @@ The goals of the hierarchical testing framework are to proved:
 * Streamlined testing to accelerate transfer of worth improvements into operations;
 * The framework should be user-friendly and well-documented, and be feasible for the community (e.g. graduate students and researchers from universities).
 
-In short, a hierarchical testing framework is needed for R&D at both universities and partner agencies so that testing of innovations is relevant for potential future R2O. Also the framework can be used  for parameters tuning, process studies, sanity checks of codes, and idealized testing.
+In short, a hierarchical testing framework (htf) is needed for R&D at both universities and partner agencies so that testing of innovations is relevant for potential future R2O. Also the framework can be used for parameters tuning, process studies, sanity checks of codes, and idealized testing.
 
 <img width="832" alt="Screen Shot 2022-04-22 at 9 40 17 AM" src="https://user-images.githubusercontent.com/30629225/164726402-8677c5a1-5ec8-4e63-82de-adb44a4fed27.png">
 
 ![Screen Shot 2022-05-20 at 11 07 10 AM](https://user-images.githubusercontent.com/30629225/169557666-7d8d9f39-1f02-4adb-954b-cbcca3de5cec.png)
 
-Based on the goals listed above, we could consider a hierarchical testing framework like the one described above (courtesy of DTC), with the capabilities of turning on/off individual components/changing resolutions/modifying physical suites. This will allow the developers/users to see which combinations work well (see examples below)
+Based on the goals listed above, we could consider a hierarchical testing framework like the one described above (courtesy of DTC), with **the capabilities of turning on/off individual components/changing resolutions/modifying physical suites.** This will allow the developers/users to see which combinations work well (see examples below)
 
 <img width="2111" alt="image" src="https://user-images.githubusercontent.com/30629225/169705463-f3914d14-7274-4140-ac91-7c43a08e9849.png">
 
-# Demo
-[Infrastructure as Code](https://github.com/clouden90/ufs-srweather-app/tree/ctest/test#ctest-for-hierarchical-testing-framework-htf)
+# UFS HSF Capabilities:
+* User-friendly and standardized workflow for BOTH model development and production runs;
+* Capability to create user customizations (e.g. Input parameter and source code modifications);
+* Experiment provenance for reproducibility and documentation;
+* Capability to integrate with a workflow engine or use its own workflow dependency generator (e.g. UFS SRW or MRW App);
+* Provides user-friendly port of model to new machines (HPC, Linux clusters and even personal laptops);
+* HSF provides model component and coupled regression testing capabilities;
+* user documentation;
+* Demo: [Example](https://github.com/clouden90/ufs-srweather-app/tree/ctest/test#ctest-for-hierarchical-testing-framework-htf)
 
 
-# Summary of the available testing capabilities within the UFS components
+
+# Summary of the available testing capabilities within the existing UFS components
 
 Table:
 
