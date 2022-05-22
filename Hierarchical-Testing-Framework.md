@@ -7,7 +7,7 @@ The goals of the UFS hierarchical testing framework are to proved:
 * Streamlined testing to accelerate transfer of worth improvements into operations;
 * The framework should be user-friendly and well-documented, and be feasible for the community (e.g. graduate students and researchers from universities).
 
-In short, a hierarchical testing framework (htf) is needed for R&D at both universities and partner agencies so that testing of innovations is relevant for potential future R2O. Also the framework can be used for parameters tuning, process studies, sanity checks of codes, and idealized testing.
+In short, a hierarchical testing framework (**HTF**) is needed for R&D at both universities and partner agencies so that testing of innovations is relevant for potential future R2O. Also the framework can be used for parameters tuning, process studies, sanity checks of codes, and idealized testing.
 
 <img width="832" alt="Screen Shot 2022-04-22 at 9 40 17 AM" src="https://user-images.githubusercontent.com/30629225/164726402-8677c5a1-5ec8-4e63-82de-adb44a4fed27.png">
 
@@ -17,13 +17,13 @@ Based on the goals listed above, we could consider a hierarchical testing framew
 
 <img width="2111" alt="image" src="https://user-images.githubusercontent.com/30629225/169705463-f3914d14-7274-4140-ac91-7c43a08e9849.png">
 
-# UFS HSF Capabilities:
+# UFS HTF Capabilities:
 * User-friendly and standardized workflow for BOTH model development and production runs;
 * Capability to create user customizations (e.g. Input parameter and source code modifications);
 * Experiment provenance for reproducibility and documentation;
 * Capability to integrate with a workflow engine or use its own workflow dependency generator (e.g. UFS SRW or MRW App);
 * Provides user-friendly port of model to new machines (HPC, Linux clusters and even personal laptops);
-* HSF provides model component and coupled regression testing capabilities;
+* HTF provides model component and coupled regression testing capabilities;
 * user documentation;
 * Demo: [Example](https://github.com/clouden90/ufs-srweather-app/tree/ctest/test#ctest-for-hierarchical-testing-framework-htf)
 
