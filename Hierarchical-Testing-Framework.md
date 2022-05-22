@@ -11,10 +11,11 @@ In short, a hierarchical testing framework is needed for R&D at both universitie
 
 <img width="832" alt="Screen Shot 2022-04-22 at 9 40 17 AM" src="https://user-images.githubusercontent.com/30629225/164726402-8677c5a1-5ec8-4e63-82de-adb44a4fed27.png">
 
-Based on the goals listed above, we could consider a hierarchical testing framework like the one described above, with the capabilities of turning on/off individual components (see Fig below). This will allow the developers/users to see which combinations work well. Note that DA is data assimilation and LR/MR/HR refers to low-, medium- and high-resolution.
-
 ![Screen Shot 2022-05-20 at 11 07 10 AM](https://user-images.githubusercontent.com/30629225/169557666-7d8d9f39-1f02-4adb-954b-cbcca3de5cec.png)
-![image](https://user-images.githubusercontent.com/30629225/169674452-6e9a8e7c-a2d4-4c41-b4b2-e7a461a907a3.png)
+
+Based on the goals listed above, we could consider a hierarchical testing framework like the one described above (courtesy of DTC), with the capabilities of turning on/off individual components/changing resolutions/modifying physical suites. This will allow the developers/users to see which combinations work well (see examples below)
+
+<img width="2111" alt="image" src="https://user-images.githubusercontent.com/30629225/169705463-f3914d14-7274-4140-ac91-7c43a08e9849.png">
 
 # Demo
 [Infrastructure as Code](https://github.com/clouden90/ufs-srweather-app/tree/ctest/test#ctest-for-hierarchical-testing-framework-htf)
