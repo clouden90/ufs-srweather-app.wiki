@@ -1,4 +1,4 @@
-# Hierarchical Testing Framework -Diagram
+# Hierarchical Testing Framework
 The goals of the hierarchical testing framework are to proved:
 
 * A common infrastructure for testing physics developments that works across all temporal and spatial scales and facilitates as efficient R2O pipeline;
@@ -14,11 +14,10 @@ In short, a hierarchical testing framework is needed for R&D at both universitie
 Based on the goals listed above, we could consider a hierarchical testing framework like the one described above, with the capabilities of turning on/off individual components (see Fig below). This will allow the developers/users to see which combinations work well. Note that DA is data assimilation and LR/MR/HR refers to low-, medium- and high-resolution.
 
 ![Screen Shot 2022-05-20 at 11 07 10 AM](https://user-images.githubusercontent.com/30629225/169557666-7d8d9f39-1f02-4adb-954b-cbcca3de5cec.png)
+![image](https://user-images.githubusercontent.com/30629225/169674452-6e9a8e7c-a2d4-4c41-b4b2-e7a461a907a3.png)
 
-# Impact of model resolution
-It was found that under certain ranges of resolutions, a model can behave similarly (e.g. Kinter el al., 2017; Also see Fig below), therefore we could test the model in lower-res as long as one stays within this range.
-
-<img width="639" alt="Screen Shot 2022-05-20 at 3 40 16 PM" src="https://user-images.githubusercontent.com/30629225/169600907-0a5bb86d-eb16-4c96-9806-1cb2ae58cb35.png">
+# Demo
+[Infrastructure as Code](https://github.com/clouden90/ufs-srweather-app/tree/ctest/test#ctest-for-hierarchical-testing-framework-htf)
 
 
 # Summary of the available testing capabilities within the UFS components
