@@ -18,7 +18,7 @@ Based on the goals listed above, we could consider a hierarchical testing framew
 
 # Proposed UFS HTF Capabilities (use UFS SRW app as an example):
 * User-friendly for BOTH model development and production runs;
-* Capability to test individual components(functions) within fv3atm;
+* Capability to test individual components(functions) within fv3atm (e.g. CCPP-SCM, UPP, stoch);
 * Capability to create user customizations (e.g. Input parameter and source code modifications);
 * Capability to integrate with a workflow engine or use its own workflow dependency generator (e.g. UFS SRW or MRW App);
 * Provides user-friendly port of model to new machines (HPC, cloud system, Linux clusters and even personal laptops);
