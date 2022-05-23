@@ -49,6 +49,8 @@ Excel sheet for UFS apps and components: [here](https://docs.google.com/spreadsh
 
 Excel sheet for 129 RT cases: [here](https://docs.google.com/spreadsheets/d/15m9v5_veGaF-UwP7DEEB-lucQrNjidWudYcmaEcF7_E/edit?usp=sharing)
 
+[Assessment of the testing requirements for the UFS model](https://docs.google.com/document/d/1UO-jblkB07vgBfguaSoA2NtNEpIwFijM/edit?usp=sharing&ouid=101609326917832572254&rtpof=true&sd=true)
+
 The regression tests used to maintain software integrity as innovations are added. Currently there are totally 129 regression tests in ufs-weather-model repo, and [here](https://docs.google.com/spreadsheets/d/15m9v5_veGaF-UwP7DEEB-lucQrNjidWudYcmaEcF7_E/edit?usp=sharing) is the excel sheet to summarize all the 129 RT cases.
 
 The operational requirement test (opnReqTest) addresses an aspect of the requirements new implementations should satisfy for operational usage, and uses the same testing framework used by the regression test. Currently the opnReqTest supports the following test cases: `thr`, `mpi`, `dcp`, `rst`, `bit`, and `dbg`. More details can be found [here](https://ufs-weather-model.readthedocs.io/en/latest/BuildingAndRunning.html#using-the-operational-requirement-test-script).
