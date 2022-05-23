@@ -21,7 +21,7 @@ Based on the goals listed above, we could consider a hierarchical testing framew
 * Capability to test individual components(functions) within fv3atm;
 * Capability to create user customizations (e.g. Input parameter and source code modifications);
 * Capability to integrate with a workflow engine or use its own workflow dependency generator (e.g. UFS SRW or MRW App);
-* Provides user-friendly port of model to new machines (HPC, cloud systemm, Linux clusters and even personal laptops);
+* Provides user-friendly port of model to new machines (HPC, cloud system, Linux clusters and even personal laptops);
 * HTF provides model component and coupled regression testing capabilities (future plan);
 * Demo: [Example](https://github.com/clouden90/ufs-srweather-app/tree/ctest/test#ctest-for-hierarchical-testing-framework-htf)
 
